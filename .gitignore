@@ -1,0 +1,4 @@
+includes/config.local.php
+data/*.json
+data/cache/*.json
+data/uploads/
